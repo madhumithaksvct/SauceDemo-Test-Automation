@@ -1,1 +1,22 @@
-ECHO is on.
+# Compiled
+*.class
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+build/
+
+# TestNG reports
+test-output/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
